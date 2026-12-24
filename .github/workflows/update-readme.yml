@@ -2,7 +2,9 @@ name: Update Retro README SVGs
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
+    - cron: "*/30 * * * *"
+  repository_dispatch:
+    types: [repo-updated]
   workflow_dispatch:
   push:
     branches:
@@ -11,6 +13,10 @@ on:
       - "scripts/generate_readme_svgs.py"
       - "assets/avatar_pixel.png"
       - ".github/workflows/update-readme.yml"
+
+concurrency:
+  group: readme-sync
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -33,14 +39,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_readme_svgs.py
 
-      - name: Commit updated SVGs if changed
+      - name: Publish SVGs to orphan assets-output branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet assets/; then
-            echo "No SVG changes detected."
-            exit 0
-          fi
+          rm -rf /tmp/assets-out
+          mkdir -p /tmp/assets-out/assets
+          cp assets/*.svg /tmp/assets-out/assets/
+          cd /tmp/assets-out
+          git init -b assets-output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/*.svg
-          git commit -m "chore: refresh live retro README stats & commits"
-          git push
+          git commit -m "chore: refresh live retro README SVGs"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" assets-output
