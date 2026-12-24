@@ -1,16 +1,36 @@
 <div align="center">
 
 <a href="https://github.com/meettomar07">
-  <img src="./assets/hero.svg" width="100%" alt="Meet Tomar retro pixel room with live commits" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero.svg" width="100%" alt="Meet Tomar retro pixel room with live commits and IST sky" />
+  </picture>
 </a>
 
 <br />
 
-<img src="./assets/about.svg" width="100%" alt="About Meet Tomar" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img src="./assets/about.svg" width="100%" alt="About Meet Tomar" />
+</picture>
 
 <br />
 
-<img src="./assets/stats.svg" width="100%" alt="GitHub retro stats" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img src="./assets/stats.svg" width="100%" alt="GitHub retro stats" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
+  <img src="./assets/contributions.svg" width="100%" alt="GitHub contribution heatmap" />
+</picture>
 
 <br />
 
@@ -18,28 +38,60 @@
   <tr>
     <td align="center" width="50%" style="border:none; padding:6px;">
       <a href="https://github.com/meettomar07/WorldSim">
-        <img src="./assets/repo-worldsim.svg" width="100%" alt="WorldSim repository" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-worldsim.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/repo-worldsim-light.svg" />
+          <img src="./assets/repo-worldsim.svg" width="100%" alt="WorldSim repository" />
+        </picture>
       </a>
     </td>
     <td align="center" width="50%" style="border:none; padding:6px;">
       <a href="https://github.com/meettomar07/FinPilot">
-        <img src="./assets/repo-finpilot.svg" width="100%" alt="FinPilot repository" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-finpilot.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/repo-finpilot-light.svg" />
+          <img src="./assets/repo-finpilot.svg" width="100%" alt="FinPilot repository" />
+        </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%" style="border:none; padding:6px;">
       <a href="https://github.com/meettomar07/agent">
-        <img src="./assets/repo-agent.svg" width="100%" alt="agent repository" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-agent.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/repo-agent-light.svg" />
+          <img src="./assets/repo-agent.svg" width="100%" alt="agent repository" />
+        </picture>
       </a>
     </td>
     <td align="center" width="50%" style="border:none; padding:6px;">
       <a href="https://github.com/meettomar07/hospital_triage_env">
-        <img src="./assets/repo-hospital.svg" width="100%" alt="hospital_triage_env repository" />
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-hospital.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/repo-hospital-light.svg" />
+          <img src="./assets/repo-hospital.svg" width="100%" alt="hospital_triage_env repository" />
+        </picture>
       </a>
     </td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img src="./assets/stack.svg" width="100%" alt="Tech stack" />
+</picture>
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/experience.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/experience-light.svg" />
+  <img src="./assets/experience.svg" width="100%" alt="Experience and education" />
+</picture>
+
+<br />
 
 <p>
   <a href="mailto:meettomar07@gmail.com"><img src="https://img.shields.io/badge/Email-meettomar07%40gmail.com-0d141f?style=flat-square&logo=gmail&logoColor=4ade80&labelColor=0d141f" alt="Email" /></a>
@@ -49,16 +101,3 @@
 </p>
 
 </div>
-
-<details>
-<summary><code>&gt; whoami --verbose</code> (experience, stack &amp; interests)</summary>
-<br />
-
-- **Education:** B.S. in Applied AI & Data Science, **IIT Jodhpur** (2nd year)
-- **Role:** Associate Product Manager at **Testkart**
-- **Focus:** Reinforcement Learning, Multi-Agent Systems, Simulation Modeling & Decision-Making under constraints
-- **Stack:** `Python` · `TypeScript` · `SQL` · `FastAPI` · `REST APIs` · `Q-Learning` · `Git`
-
-> Open to collaborating on AI/ML projects, RL research, simulation environments, hackathons, and technically challenging builds.
-
-</details>

@@ -9,26 +9,19 @@
       <stop offset="100%" stop-color="#091322"/>
     </linearGradient>
   </defs>
-
   <rect width="420" height="152" rx="14" fill="url(#repoBg)"/>
   <rect x="0.75" y="0.75" width="418.5" height="150.5" rx="13.5" fill="none" stroke="#1f2d42" stroke-width="1.5"/>
 
-  <!-- Left Pixel Icon Tile -->
   <rect x="22" y="28" width="96" height="96" rx="10" fill="url(#tileBg)" stroke="#1d3557" stroke-width="1"/>
   <g shape-rendering="crispEdges"><rect x="49.0" y="49.0" width="42" height="6" fill="#1d4ed8"/><rect x="43.0" y="55.0" width="12" height="6" fill="#1d4ed8"/><rect x="55.0" y="55.0" width="30" height="6" fill="#38bdf8"/><rect x="85.0" y="55.0" width="12" height="6" fill="#1d4ed8"/><rect x="43.0" y="61.0" width="6" height="6" fill="#1d4ed8"/><rect x="49.0" y="61.0" width="12" height="6" fill="#38bdf8"/><rect x="61.0" y="61.0" width="6" height="6" fill="#1d4ed8"/><rect x="67.0" y="61.0" width="6" height="6" fill="#f8fafc"/><rect x="73.0" y="61.0" width="6" height="6" fill="#1d4ed8"/><rect x="79.0" y="61.0" width="12" height="6" fill="#38bdf8"/><rect x="91.0" y="61.0" width="6" height="6" fill="#1d4ed8"/><rect x="43.0" y="67.0" width="6" height="6" fill="#1d4ed8"/><rect x="49.0" y="67.0" width="12" height="6" fill="#38bdf8"/><rect x="61.0" y="67.0" width="6" height="6" fill="#1d4ed8"/><rect x="67.0" y="67.0" width="6" height="6" fill="#f8fafc"/><rect x="73.0" y="67.0" width="6" height="6" fill="#1d4ed8"/><rect x="79.0" y="67.0" width="12" height="6" fill="#38bdf8"/><rect x="91.0" y="67.0" width="6" height="6" fill="#1d4ed8"/><rect x="43.0" y="73.0" width="12" height="6" fill="#1d4ed8"/><rect x="55.0" y="73.0" width="30" height="6" fill="#f8fafc"/><rect x="85.0" y="73.0" width="12" height="6" fill="#1d4ed8"/><rect x="43.0" y="79.0" width="6" height="6" fill="#1d4ed8"/><rect x="49.0" y="79.0" width="12" height="6" fill="#38bdf8"/><rect x="61.0" y="79.0" width="6" height="6" fill="#1d4ed8"/><rect x="67.0" y="79.0" width="6" height="6" fill="#f8fafc"/><rect x="73.0" y="79.0" width="6" height="6" fill="#1d4ed8"/><rect x="79.0" y="79.0" width="12" height="6" fill="#38bdf8"/><rect x="91.0" y="79.0" width="6" height="6" fill="#1d4ed8"/><rect x="43.0" y="85.0" width="6" height="6" fill="#1d4ed8"/><rect x="49.0" y="85.0" width="12" height="6" fill="#38bdf8"/><rect x="61.0" y="85.0" width="6" height="6" fill="#1d4ed8"/><rect x="67.0" y="85.0" width="6" height="6" fill="#f8fafc"/><rect x="73.0" y="85.0" width="6" height="6" fill="#1d4ed8"/><rect x="79.0" y="85.0" width="12" height="6" fill="#38bdf8"/><rect x="91.0" y="85.0" width="6" height="6" fill="#1d4ed8"/><rect x="43.0" y="91.0" width="12" height="6" fill="#1d4ed8"/><rect x="55.0" y="91.0" width="30" height="6" fill="#38bdf8"/><rect x="85.0" y="91.0" width="12" height="6" fill="#1d4ed8"/><rect x="49.0" y="97.0" width="42" height="6" fill="#1d4ed8"/></g>
 
-  <!-- Title -->
   <text x="138" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#f8fafc">hospital_triage_env</text>
-
-  <!-- Description -->
   <text x="138" y="72" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">RL environment for hospital triage,</text>
   <text x="138" y="89" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94a3b8">doctor allocation &amp; emergencies.</text>
 
-  <!-- Bottom Row: Stars -->
   <g shape-rendering="crispEdges"><rect x="142.0" y="113.0" width="2" height="2" fill="#4ade80"/><rect x="142.0" y="115.0" width="2" height="2" fill="#4ade80"/><rect x="138.0" y="117.0" width="10" height="2" fill="#4ade80"/><rect x="140.0" y="119.0" width="6" height="2" fill="#4ade80"/><rect x="138.0" y="121.0" width="2" height="2" fill="#4ade80"/><rect x="146.0" y="121.0" width="2" height="2" fill="#4ade80"/></g>
   <text x="154" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="700" fill="#4ade80">0</text>
 
-  <!-- Bottom Row: Language Badge -->
   <rect x="325.0" y="110" width="24" height="15" rx="3" fill="#3776ab"/>
   <text x="337.0" y="121" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ffd43b">PY</text>
   <text x="396" y="122" text-anchor="end" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#cbd5e1">Python</text>

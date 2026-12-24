@@ -9,7 +9,7 @@ on:
       - main
     paths:
       - "scripts/generate_readme_svgs.py"
-      - "assets/avatar_pixels.json"
+      - "assets/avatar_pixel.png"
       - ".github/workflows/update-readme.yml"
 
 permissions:
